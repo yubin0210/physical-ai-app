@@ -1,0 +1,42 @@
+{
+  "name": "robolab",
+  "private": true,
+  "version": "14.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "python3 scripts/controlkit.py && tsc --noEmit && vite build && node scripts/standalone.mjs",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "test:browser": "node tests/portal.mjs && node tests/workspace.mjs && node tests/play.mjs && node tests/lab.mjs && node tests/studio.mjs && node tests/academy.mjs && node tests/campus.mjs && node tests/code.mjs && node tests/builder.mjs && node tests/training.mjs && node tests/study.mjs && node tests/online.mjs && node tests/policy.mjs && node tests/control.mjs",
+    "kit": "npm run build && python3 scripts/kit.py"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "6.20.4",
+    "@codemirror/commands": "6.11.2",
+    "@codemirror/lang-python": "6.2.1",
+    "@codemirror/language": "6.13.1",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.44.3",
+    "@fontsource-variable/pretendard": "^5.2.2",
+    "@fontsource/press-start-2p": "^5.3.1",
+    "@lezer/highlight": "1.2.5",
+    "codemirror": "6.0.2",
+    "galmuri": "^2.40.3",
+    "lucide-react": "^1.91.0",
+    "pyodide": "0.29.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.58.2",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

@@ -1,0 +1,877 @@
+.robolab[data-page='training'] {
+  min-height: 100dvh;
+  background: var(--b-wash);
+}
+main.lab10 {
+  --display: 'Pretendard Variable', sans-serif;
+  --mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  --teal: #60e1ce;
+  color: var(--b-ink);
+  color-scheme: var(--b-scheme);
+  width: min(92%, 1410px);
+  padding: 0 0 24px;
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+[data-theme='light'] main.lab10 {
+  --teal: #09766c;
+}
+.lab10 button,
+.lab10 select,
+.lab10 input:not([type='range']),
+.lab10 .import10 {
+  font: 600 14px var(--display);
+  color: inherit;
+  border-radius: 8px;
+  gap: 7px;
+  padding: 0 10px;
+  min-height: 36px;
+  letter-spacing: inherit;
+  white-space: nowrap;
+}
+.lab10 button:enabled:hover,
+.lab10 .import10:hover {
+  background: var(--b-line);
+  filter: none;
+}
+.lab10 :is(button, select, input, .import10):focus-visible,
+.lab10 :is(.import10, .top10 label):focus-within {
+  outline: 2px solid var(--b-active);
+  outline-offset: 1px;
+}
+.lab10 button:disabled,
+.lab10 select:disabled,
+.lab10 fieldset:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.lab10 fieldset:disabled button {
+  opacity: 1;
+}
+.lab10 :is(select, input:not([type='range'])) {
+  background: var(--b-wash);
+  border: 1px solid var(--b-line);
+  min-width: 0;
+}
+.lab10 select {
+  cursor: pointer;
+}
+.lab10 small,
+.lab10 p {
+  font: 13px/1.55 var(--display);
+  color: var(--b-muted);
+  overflow-wrap: anywhere;
+}
+.lab10 svg.lucide {
+  width: 17px;
+  height: 17px;
+}
+.lab10 code {
+  font: 13px var(--mono);
+}
+.head10,
+.head10 h1,
+.top10,
+.top10 label,
+.float10,
+.float10 b,
+.legend10,
+.legend10 span,
+.transport10,
+.chartHead10,
+.stats10,
+.axis10,
+.line10,
+.method10,
+.tabs10,
+.sensors10,
+.reward10,
+.pad10,
+.file10,
+.dialog10 form,
+.dialog10 label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.head10 {
+  min-height: 82px;
+}
+.head10 h1 {
+  font-size: 23px;
+  margin-right: 9px;
+  gap: 11px;
+}
+.head10 h1 svg.lucide {
+  width: 26px;
+  height: 26px;
+  color: var(--b-active);
+}
+.flex10 {
+  flex: 1;
+}
+.head10 button {
+  border: 1px solid var(--b-line);
+  background: var(--b-paper);
+  padding: 0 14px;
+}
+.head10 button:first-of-type {
+  color: var(--b-muted);
+  background: transparent;
+  border-color: transparent;
+}
+.head10 button span {
+  color: var(--b-active);
+  font: 12px var(--mono);
+}
+.grid10 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(370px, 32%, 455px);
+  gap: 16px;
+  min-height: clamp(667px, calc(100dvh - 180px), 895px);
+}
+.left10 {
+  display: grid;
+  grid-template-rows: minmax(420px, 1fr) clamp(218px, 26vh, 266px);
+  gap: 16px;
+  min-width: 0;
+}
+.panel10,
+.sim10,
+.chart10,
+.lab10 dialog {
+  border: 1px solid var(--b-line);
+  background: var(--b-paper);
+  border-radius: 13px;
+  min-width: 0;
+  color: var(--b-ink);
+}
+.panel10,
+.sim10,
+.stage10,
+.chart10 {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.stage10,
+.scene10 {
+  flex: 1;
+  position: relative;
+}
+.top10,
+.transport10 {
+  min-height: 49px;
+  padding: 0 15px;
+  gap: 13px;
+}
+.top10 span {
+  font: 12px var(--mono);
+  color: var(--b-muted);
+  white-space: nowrap;
+}
+.top10 button {
+  margin-left: auto;
+}
+.top10 label,
+.import10 {
+  position: relative;
+  min-width: 0;
+  cursor: pointer;
+}
+.top10 label b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.top10 label select,
+.import10 input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.scene10 {
+  background: radial-gradient(ellipse, #374557, #19222b 73%);
+  isolation: isolate;
+  color: #fff;
+  overflow: hidden;
+}
+.scene10:before {
+  content: '';
+  inset: 0;
+  position: absolute;
+  z-index: -1;
+  background-image: radial-gradient(#bbd8ff35 1px, transparent 1px);
+  background-size: 23px 23px;
+}
+.scene10 canvas,
+.map10 {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.map10 {
+  height: 96%;
+  top: 2%;
+}
+.mini10 {
+  position: absolute;
+  width: clamp(105px, 19%, 174px);
+  right: 14px;
+  bottom: 12px;
+  border: 1px solid #ffffff33;
+  background: #141920dc;
+  border-radius: 7px;
+  padding: 4px;
+}
+.float10 {
+  position: absolute;
+  top: 14px;
+  left: 15px;
+  right: 15px;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.float10 b,
+.float10 button,
+.legend10,
+.paths10 {
+  padding: 8px 12px;
+  border: 1px solid #ffffff23;
+  background: #11171fec;
+  font-size: 13px;
+  min-height: 33px;
+  border-radius: 7px;
+  pointer-events: auto;
+}
+.float10 i {
+  width: 7px;
+  height: 7px;
+  background: #55e6cb;
+  border-radius: 100%;
+  box-shadow: 0 0 8px #55e6cb77;
+}
+.lab10 .float10 button:enabled:hover {
+  background: #303b47;
+}
+.legend10,
+.paths10 {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  gap: 15px;
+  font-size: 12px;
+}
+.legend10 span:before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #ffb540;
+}
+.legend10 span + span:before {
+  background: #5de3c8;
+  border-radius: 50%;
+}
+.paths10 {
+  display: grid;
+  gap: 9px;
+  left: auto;
+  right: 15px;
+  font: 12px var(--mono);
+}
+.transport10 {
+  color: var(--b-muted);
+  font-size: 13px;
+}
+.transport10 button,
+.transport10 select {
+  color: var(--b-ink);
+  min-height: 29px;
+}
+.transport10 code {
+  margin-left: auto;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.lab10 input[type='range'] {
+  accent-color: var(--orange7);
+  height: 5px;
+  margin: 10px 0;
+  min-width: 40px;
+  flex: 1;
+  cursor: pointer;
+}
+.chart10 {
+  padding: 17px 20px 14px;
+  gap: 11px;
+}
+.chartHead10 b {
+  font-size: 16px;
+}
+.chartHead10 svg {
+  color: var(--b-active);
+}
+.chartHead10 small {
+  margin-left: auto;
+}
+.stats10 {
+  gap: 8px;
+}
+.stats10 button {
+  background: var(--b-wash);
+  border: 1px solid transparent;
+  flex: 1;
+  justify-content: space-between;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--b-muted);
+  min-height: 40px;
+}
+.stats10 button b {
+  color: var(--b-ink);
+  font: 600 16px var(--mono);
+}
+.stats10 button[aria-pressed='true'] {
+  border-color: var(--b-active);
+  background: var(--b-mist);
+}
+.stats10 button[aria-pressed='true'] b {
+  color: var(--b-active);
+}
+.plot10 {
+  min-height: 0;
+  position: relative;
+  display: flex;
+  flex: 1;
+  gap: 10px;
+}
+.plot10 > div,
+.axis10 {
+  font: 11px var(--mono);
+  color: var(--b-muted);
+  justify-content: space-between;
+}
+.plot10 > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 25px;
+}
+.plot10 svg {
+  flex: 1;
+  min-width: 0;
+  color: var(--b-active);
+  height: 100%;
+  position: relative;
+}
+.plot10 > span {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  background: var(--b-paper);
+  width: fit-content;
+  height: fit-content;
+  padding: 2px 10px;
+  color: var(--b-muted);
+  font-size: 13px;
+}
+.axis10 {
+  margin-left: 35px;
+  margin-top: -6px;
+}
+.panel10 {
+  --pad: clamp(16px, 1.65vw, 26px);
+  padding: 0 var(--pad) var(--pad);
+}
+.tabs10 {
+  border-bottom: 1px solid var(--b-line);
+  gap: 0;
+  margin: 0 calc(-1 * var(--pad));
+}
+.tabs10 button {
+  color: var(--b-muted);
+  border-radius: 0;
+  flex: 1;
+  min-height: 55px;
+  font-size: 15px;
+}
+.tabs10 button[aria-pressed='true'] {
+  color: var(--b-active);
+  box-shadow: inset 0 -2px currentColor;
+}
+.panel10 fieldset,
+.bench10,
+.dialog10 {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.panel10 fieldset,
+.bench10 {
+  padding: 17px 0;
+}
+.panel10 fieldset {
+  flex: 1;
+  justify-content: space-evenly;
+}
+.line10 {
+  justify-content: space-between;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.line10 b {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.line10 button {
+  color: var(--b-muted);
+  font-size: 13px;
+}
+.line10 select {
+  max-width: 65%;
+}
+.method10 button {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  text-align: left;
+  align-items: center;
+  gap: 1px 10px;
+  flex: 1;
+  min-height: 71px;
+  background: var(--b-wash);
+  border: 1px solid var(--b-line);
+  font-size: 15px;
+}
+.method10 button svg.lucide {
+  grid-row: span 2;
+  width: 23px;
+  height: 23px;
+}
+.method10 button small {
+  font-size: 12px;
+}
+.sensors10 {
+  gap: 6px;
+}
+.sensors10 button {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid var(--b-line);
+  font-size: 13px;
+  font-weight: 550;
+  padding: 0 5px;
+  gap: 4px;
+  color: var(--b-muted);
+}
+.sensors10 button svg.lucide {
+  width: 14px;
+}
+.lab10 :is(.method10, .sensors10) button[aria-pressed='true'] {
+  border-color: var(--b-active);
+  background: var(--b-mist);
+  color: var(--b-active);
+}
+.reward10 {
+  padding: 13px;
+  background: var(--b-wash);
+  border-radius: 8px;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--b-muted);
+}
+.reward10 b,
+.demo10 small,
+.lab10 .win10 {
+  color: var(--teal);
+}
+.reward10 em {
+  color: #fd795b;
+  font-weight: 650;
+}
+.reward10 code {
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 52px;
+  overflow: auto;
+}
+.actions10 {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid var(--b-line);
+}
+.actions10 p {
+  margin-bottom: 12px;
+}
+.lab10 [role='alert'] {
+  color: #fd7659;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.lab10 .primary10 {
+  width: 100%;
+  background: var(--orange7);
+  color: #20140c;
+  font-size: 15px;
+  font-weight: 760;
+  min-height: 46px;
+}
+.lab10 .primary10:enabled:hover {
+  background: #ff9053;
+}
+.lab10 .primary10 svg {
+  fill: currentColor;
+}
+.actions10 .line10 {
+  flex-wrap: nowrap;
+}
+.actions10 progress {
+  width: 100%;
+  accent-color: var(--orange7);
+  height: 9px;
+  margin: 10px 0 15px;
+}
+.result10 {
+  padding: 0 0 14px;
+}
+.result10 .line10 button {
+  color: var(--b-active);
+}
+.pad10 {
+  gap: 5px;
+  margin: 7px 0;
+}
+.pad10 button {
+  background: var(--b-wash);
+  flex: 1;
+  min-width: 0;
+}
+.bench10 {
+  gap: 17px;
+  flex: 1;
+}
+.bench10 h2 {
+  font-size: 19px;
+  margin-top: 5px;
+}
+.bench10 .python10 {
+  background: var(--b-mist);
+  color: var(--b-active);
+  min-height: 43px;
+}
+.scores10 {
+  max-height: 385px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.scores10 button,
+.file10 {
+  width: 100%;
+  padding: 13px 6px;
+  justify-content: space-between;
+  text-align: left;
+  border-top: 1px solid var(--b-line);
+  border-radius: 0;
+  white-space: normal;
+}
+.scores10 button span:first-child,
+.file10 button:first-child {
+  flex: 1;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.scores10 button span + span {
+  text-align: right;
+}
+.scores10 small,
+.file10 small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+}
+.lab10 dialog {
+  width: min(92vw, 615px);
+  max-height: 87dvh;
+  box-shadow: none;
+  scrollbar-width: thin;
+}
+.dialog10 {
+  gap: 15px;
+}
+.dialog10 h3 {
+  font-size: 17px;
+}
+.dialog10 p {
+  font-size: 14px;
+}
+.dialog10 label {
+  justify-content: space-between;
+}
+.dialog10 input[type='range'] {
+  max-width: 55%;
+}
+.dialog10 .editor8 {
+  flex: none;
+  height: min(38vh, 340px);
+  border-radius: 8px;
+}
+.dialog10 form input {
+  flex: 1;
+}
+.dialog10 form .primary10 {
+  min-height: 36px;
+  width: auto;
+}
+.lab10 .import10 {
+  justify-content: center;
+  border: 1px dashed var(--b-muted);
+}
+.dialog10 pre {
+  font: 13px/1.5 var(--mono);
+}
+.file10 {
+  padding: 6px 0;
+}
+.file10 button:first-child {
+  text-align: left;
+  justify-content: flex-start;
+}
+@media (min-width: 901px) and (max-width: 1370px) {
+  .robolab .top7 {
+    gap: 22px;
+  }
+  .robolab .nav7 {
+    gap: 18px;
+  }
+  .robolab .actions7 .theme7 {
+    display: none;
+  }
+}
+@media (min-width: 901px) and (max-width: 1090px) {
+  .robolab .nav7 {
+    gap: 14px;
+  }
+  .robolab .actions7 .mine7 span,
+  .robolab .actions7 .xp svg {
+    display: none;
+  }
+  .robolab .top7 {
+    padding: 0 3%;
+  }
+}
+@media (max-width: 1040px) {
+  .grid10 {
+    grid-template-columns: minmax(0, 1fr) 350px;
+    gap: 11px;
+  }
+  .stats10 button {
+    font-size: 12px;
+    flex-direction: column;
+    gap: 4px;
+    padding: 5px;
+  }
+  .chart10 {
+    padding: 13px;
+  }
+  .paths10 {
+    font-size: 10px;
+    right: 8px;
+    bottom: 8px;
+    padding: 6px;
+  }
+  .legend10 {
+    left: 8px;
+    bottom: 8px;
+  }
+  .top10 span {
+    display: none;
+  }
+  .top10 button {
+    padding: 0;
+  }
+  .transport10 {
+    gap: 6px;
+    padding: 0 9px;
+  }
+}
+@media (max-width: 815px) {
+  .grid10 {
+    display: flex;
+    flex-direction: column;
+  }
+  .left10 {
+    display: contents;
+  }
+  .sim10 {
+    order: 0;
+  }
+  .panel10 {
+    order: 1;
+  }
+  .chart10 {
+    height: 228px;
+    order: 2;
+  }
+  .scene10 {
+    min-height: clamp(285px, 75vw, 395px);
+  }
+  .head10 {
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 14px 0;
+  }
+  .head10 h1 {
+    font-size: 20px;
+    margin-right: auto;
+  }
+  .head10 button {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+  .flex10 {
+    width: 100%;
+    flex: none;
+  }
+  .head10 button:not(:first-of-type) {
+    flex: 1;
+  }
+  .map10 {
+    height: 78%;
+    top: 13%;
+  }
+  .float10,
+  .legend10,
+  .paths10 {
+    font-size: 10px;
+  }
+  .legend10 {
+    padding: 5px 8px;
+    min-height: 26px;
+  }
+  .float10 {
+    top: 8px;
+    left: 8px;
+    right: 8px;
+  }
+  .float10 b,
+  .float10 button {
+    font-size: 12px;
+    min-height: 30px;
+    padding: 5px 8px;
+  }
+  .paths10 {
+    display: flex;
+    gap: 6px;
+    min-height: 23px;
+    right: 8px;
+    bottom: 5px;
+  }
+  .scene10:has(.paths10) .legend10 {
+    display: none;
+  }
+  .dialog10 .editor8 .cm-editor {
+    font-size: 12px;
+  }
+}
+@media (max-width: 420px) {
+  .head10 h1 {
+    font-size: 17px;
+    gap: 5px;
+  }
+  .head10 button:first-of-type {
+    padding: 0 4px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .lab10 .head10 h1 svg {
+    width: 21px;
+  }
+  .panel10 {
+    --pad: 13px;
+  }
+  .lab10 dialog article {
+    padding: 16px;
+  }
+  .method10 button {
+    gap: 2px 5px;
+    padding: 0 6px;
+    font-size: 14px;
+  }
+  .method10 button svg.lucide {
+    width: 18px;
+  }
+  .sensors10 button {
+    font-size: 12px;
+  }
+  .transport10 code {
+    font-size: 11px;
+  }
+  .top10 {
+    padding: 0 10px;
+  }
+  .stats10 button b {
+    font-size: 14px;
+  }
+  .line10 {
+    gap: 5px;
+  }
+  .lab10 small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .robolab .nav7 button {
+    font-size: 12px;
+  }
+  .head10 h1 {
+    font-size: 16px;
+  }
+  .head10 button:first-of-type svg {
+    display: none;
+  }
+  .sensors10 button svg.lucide {
+    display: none;
+  }
+  .transport10 input[type='range'] {
+    width: 50px;
+  }
+}
+.lab10 .top10 label select:disabled {
+  opacity: 0;
+}
+.method10 button {
+  align-content: center;
+  row-gap: 4px;
+}
+.validation10 {
+  background: var(--b-wash);
+  border-radius: 8px;
+  padding: 12px 14px;
+  overflow-wrap: anywhere;
+}
+.validation10 summary {
+  font-size: 15px;
+  font-weight: 690;
+  cursor: pointer;
+}
+.validation10 small {
+  display: block;
+  margin: 7px 0 0 16px;
+}
+.validation10 .line10 {
+  font-size: 13px;
+  gap: 6px;
+  margin-top: 9px;
+  padding-top: 9px;
+  border-top: 1px solid var(--b-line);
+}

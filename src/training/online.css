@@ -1,0 +1,363 @@
+.online12 .controls11 {
+  gap: 16px;
+}
+.online12 .top10 b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.online12 .toggle12 {
+  display: flex;
+  margin-left: auto;
+  background: var(--b-wash);
+  border-radius: 8px;
+  padding: 3px;
+  gap: 2px;
+}
+.online12 .toggle12 button {
+  min-height: 30px;
+  font-size: 13px;
+  padding: 0 12px;
+  color: var(--b-muted);
+  margin: 0;
+}
+.online12 .toggle12 button[aria-pressed='true'] {
+  background: var(--b-paper);
+  box-shadow: 0 1px 4px #0002;
+  color: var(--b-active);
+}
+.seed12 {
+  display: grid;
+  gap: 5px;
+  background: var(--b-wash);
+  padding: 14px;
+  border-radius: 9px;
+}
+.arms12 {
+  display: grid;
+  gap: 10px;
+}
+.arms12 > div {
+  display: grid;
+  gap: 3px;
+  border-bottom: 1px solid var(--b-line);
+  padding: 0 0 10px;
+}
+.online12 .controls11 strong {
+  color: var(--b-active);
+}
+.scores12 {
+  display: grid;
+  gap: 6px;
+}
+.online12 .scores12 > * {
+  display: grid;
+  grid-template-columns: minmax(105px, 1.6fr) repeat(3, 1fr);
+  gap: 3px;
+  padding: 0 7px;
+  align-items: center;
+  justify-items: center;
+}
+.scores12 > div {
+  font-size: 12px;
+  color: var(--b-muted);
+}
+.scores12 b {
+  justify-self: start;
+}
+.online12 .scores12 button {
+  font-size: 14px;
+  min-height: 51px;
+  background: var(--b-wash);
+  border: 1px solid transparent;
+}
+.online12 .scores12 button[aria-pressed='true'] {
+  border-color: var(--b-active);
+  background: var(--b-mist);
+}
+.scores12 button span {
+  font: 600 17px var(--mono);
+}
+.scores12 button small {
+  font: 12px var(--mono);
+}
+.online12 .maps12 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  max-height: 136px;
+  overflow: auto;
+}
+.online12 .maps12 button {
+  font: 13px var(--mono);
+  border: 1px solid var(--b-line);
+  color: var(--b-muted);
+  padding: 0;
+  min-height: 37px;
+}
+.online12 .maps12 button[aria-pressed='true'] {
+  border-color: var(--b-active);
+  color: var(--b-ink);
+  background: var(--b-mist);
+}
+.maps12 .ok12 {
+  color: var(--teal);
+}
+.maps12 .hit12 {
+  color: #ee7056;
+}
+.online12 .axis10 {
+  margin: 6px 0 0;
+}
+.trace12 h2,
+.keys12 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.trace12 h2 svg {
+  color: var(--b-active);
+}
+.keys12 {
+  gap: 20px;
+  font-size: 13px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.keys12 span {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.keys12 span:before {
+  content: '';
+  width: 10px;
+  height: 3px;
+  background: currentColor;
+}
+.plot12 {
+  position: relative;
+  height: 112px;
+}
+.plot12 svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.plot12 input[type='range'] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  height: 100%;
+  margin: 0;
+}
+.plot12:focus-within {
+  outline: 1px solid var(--teal);
+  outline-offset: 3px;
+}
+.examples12 > div:last-child {
+  display: flex;
+  gap: 11px;
+  overflow: auto;
+  padding: 2px 0 6px;
+}
+.online12 .examples12 button {
+  display: grid;
+  flex: 1 0 134px;
+  justify-items: center;
+  justify-content: stretch;
+  background: var(--b-wash);
+  border: 1px solid var(--b-line);
+  padding: 10px;
+  font-size: 13px;
+  color: var(--b-muted);
+}
+.examples12 svg {
+  width: 100%;
+  height: 108px;
+  background: #161e26;
+  border-radius: 5px;
+}
+.online12 .examples12 button[aria-pressed='true'] {
+  border-color: var(--b-active);
+  color: var(--b-active);
+}
+.teach12 {
+  color: #dfeaf2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 29%);
+  flex: 1;
+  align-items: center;
+  background: radial-gradient(ellipse at 32% 42%, #22313e, #10161c 86%);
+  padding: 22px;
+  gap: 18px;
+}
+.teach12 svg {
+  width: 100%;
+  height: 100%;
+  max-height: 345px;
+}
+.step12 {
+  display: grid;
+  gap: 10px;
+  padding: 10px 0;
+}
+.step12 strong {
+  color: #70f0d0;
+  font-size: 26px;
+}
+.step12 span b {
+  color: #ff994e;
+}
+.online12 .step12 small {
+  color: #adbdcc;
+}
+.step12 > span {
+  padding-bottom: 18px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #ffffff28;
+}
+.step12 > div span {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.step12 > div:last-child b {
+  color: #6ce4d0;
+}
+.step12 i {
+  display: block;
+  height: 6px;
+  background: #37414c;
+  border-radius: 4px;
+  margin-top: 6px;
+}
+.teach12 .step12 i i {
+  background: #ff8c40;
+}
+.teach12 .step12 > div:last-child i i {
+  background: #6ce4d0;
+}
+@media (max-width: 1000px) {
+  .online12 .scores12 > * {
+    font-size: 12px;
+    padding: 0 4px;
+  }
+  .online12 .scores12 button {
+    font-size: 13px;
+  }
+  .teach12 {
+    padding: 12px;
+    gap: 10px;
+    grid-template-columns: minmax(0, 1fr) 146px;
+  }
+  .keys12 {
+    gap: 10px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 815px) {
+  .lab10 .head10:has(.link12) .flex10 {
+    display: block;
+    width: 100%;
+  }
+  .lab10 .head10:has(.link12) button:last-child {
+    width: auto;
+    flex: 1;
+  }
+  .online12 .controls11 {
+    gap: 12px;
+  }
+}
+@media (max-width: 570px) {
+  .online12 .toggle12 button {
+    padding: 0 8px;
+    font-size: 12px;
+  }
+  .online12 .top10 {
+    font-size: 12px;
+  }
+  .online12 .scores12 > * {
+    grid-template-columns: minmax(94px, 1.65fr) repeat(3, 1fr);
+    padding: 0 3px;
+  }
+  .scores12 button span {
+    font-size: 14px;
+  }
+  .scores12 button small {
+    font-size: 11px;
+  }
+  .online12 .scores12 button {
+    font-size: 12px;
+    min-height: 42px;
+  }
+  .scores12 > div span {
+    font-size: 11px;
+  }
+  .online12 .trace12 h2 {
+    font-size: 14px;
+  }
+  .online12 .trace12 h2 svg {
+    display: none;
+  }
+  .trace12 .line10 {
+    gap: 5px;
+  }
+  .online12 .trace12 .toggle12 button {
+    padding: 0 5px;
+    font-size: 11px;
+  }
+  .keys12 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 12px;
+  }
+  .teach12 {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .teach12 svg {
+    height: 225px;
+  }
+  .step12 {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    font-size: 12px;
+    gap: 6px 12px;
+    padding: 8px 0;
+  }
+  .step12 strong {
+    font-size: 16px;
+  }
+  .step12 > span {
+    padding-bottom: 0;
+    margin: 0;
+    border: 0;
+    white-space: nowrap;
+  }
+  .online12 .step12 small {
+    font-size: 12px;
+  }
+  .step12 > div span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .online12 .controls11 {
+    padding: 12px;
+  }
+  .online12 .scores12 > * {
+    grid-template-columns: minmax(85px, 1.65fr) repeat(3, 1fr);
+    padding: 0 1px;
+  }
+  .online12 .scores12 button {
+    font-size: 11px;
+  }
+  .online12 .top10 > svg {
+    display: none;
+  }
+  .online12 .toggle12 button {
+    padding: 0 6px;
+  }
+}

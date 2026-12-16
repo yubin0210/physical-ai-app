@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RoboLab · 배송 로봇 디자인 시안</title>
+  <body>
+    <header>
+      <strong
+        ><svg width="34" height="34" viewBox="0 0 36 36" fill="currentColor">
+          <path d="M2 10 18 1l16 9-16 9zM2 15l13 7.5V35L2 27zM21 22.5 34 15v12l-13 8z" /></svg
+        >RoboLab</strong
+      >
+      <nav aria-label="화면 모드"></nav>
+      <button id="pricing">구독안 보기</button>
+    </header>
+    <main>
+      <div class="hero">
+        <div>
+          <span class="mono">ROBOTICS &nbsp; / &nbsp; CAMPUS &nbsp; 01</span>
+          <h1>배송 로봇 <span>R–01</span></h1>
+        </div>
+        <span class="note">디자인 시안</span>
+      </div>
+      <section>
+        <div class="viewer">
+          <div class="tools">
+            <span id="mode"></span><button id="reset" aria-label="시점 복원"></button>
+          </div>
+          <canvas
+            aria-label="드래그 또는 좌우 방향키로 3D 로봇을 회전할 수 있습니다."
+            tabindex="0"
+          ></canvas>
+          <div class="bar">
+            <div id="face"></div>
+            <button id="split"></button>
+          </div>
+        </div>
+        <article aria-live="polite"></article>
+      </section>
+      <aside>
+        <span id="foot"></span><span class="mono">R–01 &nbsp; / &nbsp; DESIGN STUDY</span>
+      </aside>
+    </main>
+    <dialog aria-label="구독안">
+      <form method="dialog">
+        <h2>구독안</h2>
+        <button aria-label="닫기">✕</button>
+      </form>
+      <p>
+        개인용 월 구독료와 기관용 계약안입니다. 시안에서는 모든 화면을 자유롭게 둘러볼 수 있습니다.
+      </p>
+      <div id="plans"></div>
+    </dialog>
+    <script type="module" src="./concept.js"></script>
+  </body>
+</html>

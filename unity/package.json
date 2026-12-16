@@ -1,0 +1,6 @@
+{
+  "name": "com.robolab.delivery",
+  "displayName": "RoboLab Delivery Replay",
+  "version": "1.0.0",
+  "description": "Replay a robolab.delivery.v1 file on a 3D board."
+}

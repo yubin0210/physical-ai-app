@@ -1,0 +1,59 @@
+{
+  "format": "robolab.delivery.v1",
+  "world": {
+    "name": "햇살 배송소",
+    "start": 78,
+    "parcel": 49,
+    "dock": 20,
+    "blocks": [
+      12,
+      13,
+      16,
+      26,
+      30,
+      35,
+      36,
+      40,
+      45,
+      46,
+      51,
+      52,
+      57,
+      59,
+      60,
+      64,
+      70,
+      72,
+      73,
+      74,
+      80,
+      86
+    ]
+  },
+  "robot": {
+    "name": "로비",
+    "suit": 0,
+    "wheel": 0,
+    "motor": 0,
+    "sensor": 0,
+    "power": 85
+  },
+  "runs": [
+    {
+      "mode": "sensor",
+      "actions": "UUDRRUURRUURURRR",
+      "cost": 257,
+      "turns": 11,
+      "collisions": 0,
+      "delivered": true
+    },
+    {
+      "mode": "map",
+      "actions": "URRUURRUURURRR",
+      "cost": 223,
+      "turns": 9,
+      "collisions": 0,
+      "delivered": true
+    }
+  ]
+}

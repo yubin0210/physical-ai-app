@@ -1,0 +1,397 @@
+main.policy13 {
+  --mono8: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  width: min(94%, 1480px);
+}
+.work13 {
+  display: grid;
+  grid-template-columns: minmax(0, 46%) minmax(0, 1fr);
+  grid-template-rows: minmax(415px, 1fr) auto;
+  gap: 15px;
+  min-height: clamp(728px, calc(100dvh - 180px), 960px);
+}
+.code13,
+.results13 {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  border: 1px solid var(--b-line);
+  background: var(--b-paper);
+  border-radius: 13px;
+  overflow: hidden;
+}
+.code13 {
+  grid-area: 1/1/3/2;
+}
+.code13 > .line10 {
+  padding: 10px 12px 10px 18px;
+  gap: 6px;
+}
+.code13 > .line10 b {
+  margin-right: auto;
+  font: 600 14px var(--mono8);
+}
+.policy13 .code13 > .line10 :is(button, select) {
+  min-height: 34px;
+  font-size: 13px;
+}
+.source13 {
+  min-height: 360px;
+  position: relative;
+  flex: 1;
+}
+.source13[inert] {
+  opacity: 0.7;
+}
+.source13 .editor8 {
+  position: absolute;
+  inset: 0;
+}
+.policy13 .editor8 .cm-editor {
+  height: 100%;
+}
+.console13 {
+  padding: 13px 18px 8px;
+  min-height: 114px;
+  border-top: 1px solid var(--b-line);
+}
+.policy13 .line10 {
+  justify-content: space-between;
+}
+.console13 .line10 b {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.console13 svg.lucide {
+  color: var(--b-active);
+}
+.console13 pre {
+  font: 12px/1.5 var(--mono8);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 82px;
+  overflow: auto;
+  color: var(--b-muted);
+  margin: 8px 0;
+}
+.console13 p {
+  margin: 8px 0 0;
+}
+.console13 progress {
+  width: 100%;
+  accent-color: var(--teal);
+  height: 7px;
+  margin-top: 12px;
+}
+.metric13 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 12px var(--mono8);
+  margin-top: 8px;
+  color: var(--teal);
+}
+.metric13 svg {
+  width: 44%;
+  height: 35px;
+  flex: 1;
+  min-width: 0;
+}
+.run13,
+.files13 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.run13 {
+  padding: 12px 15px 15px;
+}
+.policy13 .run13 button:not(.primary10),
+.policy13 .files13 button {
+  border: 1px solid var(--b-line);
+  font-size: 13px;
+}
+.policy13 .run13 button {
+  min-height: 43px;
+}
+.policy13 .run13 .primary10 {
+  flex: 1;
+}
+.policy13 .top10 b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.policy13 .top10 small {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.policy13 .top10 svg {
+  color: var(--b-active);
+}
+.policy13 .tele13 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 16px;
+  border-top: 1px solid var(--b-line);
+  font-size: 12px;
+  color: var(--b-muted);
+  background: var(--b-wash);
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.tele13 b {
+  font: 600 12px var(--mono8);
+  color: var(--teal);
+  margin-left: 4px;
+}
+.results13 {
+  padding: 16px 19px;
+  gap: 12px;
+}
+.results13 .line10 h2 {
+  font-size: 16px;
+}
+.results13 .line10 button {
+  font-size: 13px;
+  min-height: 26px;
+  color: var(--b-muted);
+}
+.results13 p {
+  margin: 0;
+}
+.summary13,
+.compare13 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.summary13 span {
+  padding: 13px 15px;
+  color: var(--b-muted);
+  font-size: 13px;
+  background: var(--b-wash);
+  border-radius: 8px;
+}
+.summary13 b {
+  display: block;
+  font-size: 20px;
+  color: var(--b-ink);
+  margin-top: 6px;
+}
+.compare13 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.policy13 .compare13 button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  text-align: left;
+  align-items: center;
+  justify-content: stretch;
+  gap: 5px;
+  background: var(--b-wash);
+  border: 1px solid transparent;
+  padding: 12px 14px;
+}
+.compare13 b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.compare13 small {
+  grid-column: 1/-1;
+  font-size: 12px;
+}
+.compare13 strong {
+  font: 700 18px var(--mono8);
+}
+.policy13 .compare13 button[aria-pressed='true'],
+.policy13 .picks13 button[aria-pressed='true'] {
+  color: var(--b-active);
+  background: var(--b-mist);
+  border-color: var(--b-active);
+}
+.picks13 {
+  display: flex;
+  gap: 7px;
+  overflow: auto;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--b-line) transparent;
+}
+.policy13 .picks13 button {
+  display: grid;
+  gap: 3px;
+  font-size: 11px;
+  color: var(--b-muted);
+  padding: 7px 10px;
+  min-width: 61px;
+  border: 1px solid var(--b-line);
+}
+.picks13 b {
+  font-size: 12px;
+}
+.picks13 .crash13 {
+  color: #ed785f;
+}
+.files13 button {
+  flex: 1;
+}
+.options13 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+.options13 label {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+.options13 select,
+.options13 input {
+  width: 100%;
+}
+.policy13 .dialog10 > label select {
+  max-width: 70%;
+}
+@media (max-width: 1110px) {
+  .lab10 .head10:has(.launch13) button {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+  .lab10 .head10:has(.launch13) h1 {
+    font-size: 20px;
+    gap: 5px;
+    margin-right: 0;
+  }
+  .policy13 .tele13 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .policy13 .run13,
+  .policy13 .files13 {
+    gap: 5px;
+  }
+  .policy13 .run13 button:not(.primary10),
+  .policy13 .files13 button {
+    padding: 0 7px;
+    font-size: 12px;
+  }
+  .policy13 .compare13 button {
+    padding: 10px;
+  }
+  .policy13 .compare13 b {
+    grid-column: 1/-1;
+  }
+  .policy13 .compare13 strong {
+    grid-column: 1/-1;
+  }
+  .policy13 .code13 .cm-editor {
+    font-size: 12px;
+  }
+}
+@media (max-width: 975px) {
+  .lab10 .head10:has(.launch13) {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 12px 0;
+  }
+  .lab10 .head10:has(.launch13) h1 {
+    margin-right: auto;
+  }
+  .lab10 .head10:has(.launch13) .flex10 {
+    width: 100%;
+    flex: none;
+  }
+  .lab10 .head10:has(.launch13) button:not(:first-of-type) {
+    flex: 1;
+  }
+}
+@media (max-width: 815px) {
+  .policy13 .work13 {
+    display: flex;
+    flex-direction: column;
+  }
+  .policy13 .source13 {
+    min-height: clamp(340px, 49dvh, 530px);
+  }
+  .policy13 .console13 {
+    min-height: 80px;
+  }
+  .policy13 .run13 {
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+  .policy13 .run13 button {
+    flex: 1;
+  }
+  .policy13 .results13 {
+    padding: 15px;
+  }
+  .policy13 .top10 {
+    padding: 0 10px;
+  }
+  .policy13 .summary13 span {
+    padding: 10px;
+  }
+  .policy13 .code13 > .line10 {
+    padding: 9px;
+  }
+}
+@media (max-width: 580px) {
+  .lab10 .head10:has(.launch13) button:not(:first-of-type) {
+    flex: 1 0 45%;
+  }
+  .lab10 .head10:has(.launch13) h1 {
+    font-size: 17px;
+  }
+  .policy13 .compare13 small {
+    white-space: normal;
+    line-height: 1.3;
+  }
+  .policy13 .run13 .primary10 {
+    flex-basis: 100%;
+  }
+  .policy13 .head10 button:not(:first-of-type) {
+    padding: 0 6px;
+  }
+  .policy13 .tele13 {
+    font-size: 11px;
+    gap: 7px;
+    padding: 10px;
+  }
+  .tele13 b {
+    font-size: 11px;
+    margin: 0;
+  }
+  .policy13 .code13 > .line10 :is(button, select) {
+    padding: 0 6px;
+    font-size: 12px;
+  }
+  .policy13 .files13 button {
+    gap: 3px;
+    padding: 0 5px;
+  }
+  .policy13 .summary13 span {
+    font-size: 12px;
+  }
+}
+.split13 {
+  display: flex;
+  gap: 14px;
+}
+.policy13 .split13 button {
+  color: var(--b-muted);
+  padding: 0 1px;
+  font-size: 13px;
+  border-radius: 0;
+  min-height: 27px;
+  border-bottom: 2px solid transparent;
+}
+.policy13 .split13 button[aria-pressed='true'] {
+  color: var(--b-active);
+  border-color: var(--b-active);
+}
+.policy13 .picks13 button {
+  flex: 1;
+}

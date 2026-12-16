@@ -1,0 +1,178 @@
+.control14 .source13 {
+  min-height: 315px;
+}
+.control14 .console13 {
+  min-height: 102px;
+}
+.control14 .console13 pre {
+  max-height: 74px;
+}
+.control14 .console13 [role='alert'] {
+  color: var(--b-active);
+}
+.rows14 {
+  padding: 12px 15px 3px;
+  border-top: 1px solid var(--b-line);
+}
+.rows14 > div,
+.lab10 .rows14 button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20% 19% 22%;
+  text-align: right;
+  width: 100%;
+  gap: 4px;
+  align-items: center;
+  font-size: 13px;
+  padding: 0 12px;
+  min-height: 36px;
+  font-weight: 500;
+}
+.rows14 > div {
+  font-size: 12px;
+  color: var(--b-muted);
+  min-height: 26px;
+}
+.rows14 > * > :first-child {
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rows14 button strong:before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: 8px;
+  background: var(--b-line);
+  vertical-align: 2px;
+}
+.rows14 button[aria-pressed='true'] strong:before {
+  background: var(--teal);
+}
+.control14 .rows14 button[aria-pressed='true'] {
+  color: var(--teal);
+  background: color-mix(in srgb, var(--teal) 9%, transparent);
+}
+.legend14,
+.plot14 {
+  font: 12px var(--mono8);
+  color: var(--b-muted);
+}
+.legend14 {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+}
+.legend14 b {
+  margin-left: auto;
+  color: var(--b-ink);
+}
+.cmd14 {
+  color: var(--b-active);
+}
+.actual14 {
+  color: var(--teal);
+}
+.legend14 span:not(:last-of-type):before {
+  content: '';
+  display: inline-block;
+  background: currentColor;
+  width: 11px;
+  height: 2px;
+  margin-right: 6px;
+  vertical-align: 4px;
+}
+.plot14 {
+  position: relative;
+  margin: 0 7px 1px 34px;
+  font-size: 11px;
+}
+.plot14 > span {
+  position: absolute;
+  right: calc(100% + 9px);
+}
+.plot14 > span + span {
+  top: 87px;
+}
+.plot14 svg {
+  width: 100%;
+  height: 100px;
+}
+.plot14 polyline {
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+.plot14 .cmd14 {
+  stroke-dasharray: 4 2;
+}
+.plot14 > div {
+  display: flex;
+  justify-content: space-between;
+}
+.plot14 input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100px;
+  opacity: 0;
+  cursor: crosshair;
+  margin: 0;
+}
+.plot14:focus-within {
+  outline: 1px solid var(--b-active);
+}
+.kit14 {
+  padding: 10px;
+  font-weight: 650;
+  font-size: 13px;
+  color: var(--teal);
+  background: var(--b-wash);
+  border-radius: 8px;
+}
+.control14 .dialog10 pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .control14 .source13 {
+    min-height: 335px;
+  }
+  .lab10 .head10:has(.open14) button:not(:first-of-type) {
+    flex: 1 1 auto;
+  }
+}
+@media (max-width: 540px) {
+  .rows14 {
+    padding: 8px;
+  }
+  .rows14 > div,
+  .lab10 .rows14 button {
+    font-size: 11px;
+    padding: 0 5px;
+  }
+  .control14 .run13 .primary10 {
+    flex-basis: auto;
+  }
+  .control14 .run13 button {
+    font-size: 12px;
+    padding: 0 6px;
+  }
+  .legend14 {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .lab10 .head10:has(.open14) button:not(:first-of-type) {
+    padding: 0 4px;
+    font-size: 11px;
+  }
+  .lab10 .head10:has(.open14) button:not(:first-of-type) svg {
+    display: none;
+  }
+  .control14 .top10 small {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,647 @@
+.bench,
+.robolab > dialog:has(.tool-list, .plans6, .settings) {
+  --display: 'Pretendard Variable', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+.robolab {
+  --b-ink: #172639;
+  --b-muted: #536274;
+  --b-paper: white;
+  --b-wash: #f4f6fa;
+  --b-line: #d8e0ea;
+  --b-active: #3051d6;
+  --b-mist: #edf2ff;
+  --stage: #e5ebf3;
+  --glow: #ffffff70;
+  --dots: #6b8aaf39;
+  --b-scheme: light;
+}
+.robolab[data-mode='guide'] {
+  --b-active: #007968;
+  --stage: #d8f4ee;
+  --b-mist: #e1f7ed;
+  --b-wash: #f9f9f3;
+}
+.robolab[data-theme='dark'] {
+  --b-active: #88dcf8;
+  --stage: #243450;
+  --b-wash: #101928;
+  --b-paper: #17253a;
+  --b-mist: #223955;
+  --b-ink: #f4f7fa;
+  --b-muted: #afc2d9;
+  --b-line: #364b65;
+  --glow: #51678560;
+  --dots: #6e94bd5c;
+  --b-scheme: dark;
+}
+.robolab[data-page='home'] {
+  min-height: 100dvh;
+  background: var(--b-wash);
+}
+.bench,
+.robolab > dialog:has(.tool-list, .settings, .plans6) {
+  color: var(--b-ink);
+  color-scheme: var(--b-scheme);
+}
+:is(.bench, .tool-list, .plans6) button {
+  font-weight: 650;
+  gap: 8px;
+  border-radius: 10px;
+}
+:is(.bench, .tool-list, .plans6) button:enabled:hover {
+  background: var(--b-mist);
+  filter: none;
+}
+:is(.bench, .tool-list, .plans6) :focus-visible,
+.map-picker:focus-within {
+  outline: 3px solid #eca125;
+  outline-offset: 0;
+}
+.switches,
+.bench-heading,
+.bench-links,
+.map-picker,
+.model-top,
+.model-bottom,
+.algorithm,
+.b-metrics,
+.bench-footer,
+.bench-footer > *,
+.bench-links {
+  display: flex;
+  align-items: center;
+}
+.b-kicker,
+.tool-list button > svg:first-child {
+  color: var(--b-active);
+}
+.bench svg {
+  width: 18px;
+  height: 18px;
+}
+.switches {
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--b-wash);
+  gap: 4px;
+}
+.switches button {
+  flex: 1;
+  white-space: nowrap;
+  color: var(--b-muted);
+  font-size: 15px;
+  padding: 10px 20px;
+}
+.switches button[aria-pressed='true'] {
+  color: var(--b-active);
+  background: var(--b-paper);
+  box-shadow: 0 2px 5px #03163112;
+}
+main.bench {
+  width: min(91%, 1340px);
+  min-width: 0;
+  padding: clamp(20px, 4vh, 54px) 0 22px;
+}
+.bench-heading,
+.model-top,
+.bench-footer {
+  justify-content: space-between;
+}
+.bench-heading {
+  align-items: end;
+  margin-bottom: 23px;
+}
+.b-kicker {
+  font:
+    700 12px 'SFMono-Regular',
+    Consolas,
+    monospace;
+  letter-spacing: 1.1px;
+}
+.b-kicker span {
+  opacity: 0.53;
+}
+.bench h1 {
+  letter-spacing: -1.5px;
+  margin-top: 7px;
+  font-size: clamp(28px, 2.7vw, 42px);
+  font-weight: 800;
+  line-height: 1.18;
+}
+.bench h1 em {
+  color: var(--b-muted);
+  font-weight: 450;
+  margin-left: 5px;
+}
+.bench-links,
+.bench-footer > *,
+.model-bottom {
+  gap: 10px;
+}
+.map-picker,
+.b-run {
+  height: 44px;
+  padding: 0 15px;
+  gap: 8px;
+  font-size: 15px;
+}
+.map-picker {
+  position: relative;
+  border: 1px solid var(--b-line);
+  border-radius: 10px;
+  background: var(--b-paper);
+  color: var(--b-muted);
+}
+.map-picker strong {
+  white-space: nowrap;
+  max-width: 24vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.map-picker select {
+  cursor: pointer;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+}
+.bench button:is(.b-action, .b-run) {
+  background: var(--b-active);
+  color: var(--b-paper);
+}
+.bench button:is(.b-action, .b-run):hover {
+  background: var(--b-active);
+  filter: brightness(0.92);
+}
+.workarea {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(375px, 32%);
+  background: var(--b-paper);
+  border: 1px solid var(--b-line);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 14px 48px #10284808;
+}
+.model-view {
+  position: relative;
+  isolation: isolate;
+  min-height: 510px;
+  background:
+    radial-gradient(ellipse at 51% 32%, var(--glow), transparent 60%),
+    radial-gradient(circle, var(--dots) 1px, transparent 1.2px) center/22px 22px,
+    var(--stage);
+}
+.model-view canvas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  touch-action: none;
+  cursor: grab;
+  z-index: -1;
+  image-rendering: auto;
+}
+.model-view canvas:active {
+  cursor: grabbing;
+}
+.model-view:has([data-renderer='cpu'])::before {
+  content: '';
+  position: absolute;
+  inset: 52% 16% 16%;
+  background: radial-gradient(ellipse, #152a4c58, transparent 67%);
+  z-index: -2;
+}
+.model-top,
+.model-bottom {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  font-size: 14px;
+}
+.model-top {
+  top: 5%;
+  font-weight: 700;
+  color: var(--b-muted);
+}
+.model-top i {
+  background: var(--b-active);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 9px;
+}
+.model-bottom {
+  bottom: 5%;
+  justify-content: center;
+}
+.model-top button,
+.model-bottom > * {
+  background: var(--b-paper);
+  padding: 4px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px #1726390c;
+}
+.model-top button {
+  height: 40px;
+  width: 40px;
+}
+.model-bottom button {
+  font-size: 14px;
+  padding: 9px 15px;
+  white-space: nowrap;
+}
+.model-bottom > button {
+  height: 46px;
+}
+.model-view button[aria-pressed='true'] {
+  background: var(--b-mist);
+  color: var(--b-active);
+  box-shadow: none;
+}
+.inspector {
+  padding: clamp(24px, 2.25vw, 36px);
+  align-self: center;
+}
+.inspector h2 {
+  font-size: 27px;
+  letter-spacing: -0.9px;
+  margin: 9px 0 8px;
+}
+.inspector p,
+.bench-footer,
+.plans6 p {
+  font-size: 15px;
+  color: var(--b-muted);
+  line-height: 1.5;
+}
+.part-tabs {
+  margin: 19px 0 14px;
+}
+.part-tabs button {
+  font-size: 14px;
+  padding: 8px 4px;
+  gap: 5px;
+}
+.part-rows {
+  display: grid;
+  gap: 9px;
+  margin-bottom: 17px;
+}
+.part-rows button {
+  width: 100%;
+  text-align: left;
+  justify-content: start;
+  gap: 13px;
+  border: 1px solid var(--b-line);
+  border-radius: 13px;
+  padding: 11px;
+}
+.part-rows button[aria-pressed='true'] {
+  border-color: var(--b-active);
+  background: var(--b-mist);
+  box-shadow: inset 0 0 0 1px var(--b-active);
+  color: var(--b-active);
+}
+.part-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: var(--b-wash);
+  border-radius: 11px;
+  color: var(--b-active);
+}
+.part-icon svg {
+  width: 24px;
+  height: 24px;
+}
+.part-rows button > svg {
+  margin-left: auto;
+  margin-right: 5px;
+}
+:is(.part-rows, .plans6, .tool-list) small {
+  display: block;
+  color: var(--b-muted);
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+.b-metrics {
+  padding: 13px 0;
+  border-block: 1px solid var(--b-line);
+}
+.b-metrics div {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+  color: var(--b-muted);
+}
+.b-metrics div + div {
+  border-left: 1px solid var(--b-line);
+}
+.b-metrics b {
+  display: block;
+  color: var(--b-ink);
+  font-size: 19px;
+  margin-top: 2px;
+}
+.b-action {
+  width: 100%;
+  height: 49px;
+  margin-top: 18px;
+}
+.algorithm {
+  gap: 6px;
+  color: var(--b-muted);
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.algorithm select {
+  margin-left: auto;
+  background: var(--b-paper);
+  color: var(--b-ink);
+  padding: 7px;
+  border-radius: 8px;
+  border: 1px solid var(--b-line);
+  font: inherit;
+}
+.part-rows .result-line {
+  position: relative;
+  overflow: hidden;
+  justify-content: space-between;
+  border: none;
+  border-radius: 6px;
+}
+.part-rows .result-line[aria-pressed='true'] {
+  box-shadow: none;
+}
+.result-line i {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: #8ea4c3;
+}
+.result-line[aria-pressed='true'] i {
+  background: var(--b-active);
+}
+.inspector .explain6 {
+  font-size: 14px;
+  background: var(--b-wash);
+  border-radius: 10px;
+  padding: 12px;
+}
+.bench-footer {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.bench-footer button {
+  padding: 9px;
+  color: var(--b-active);
+}
+.robolab > dialog:has(.tool-list, .plans6, .settings) {
+  --dark: var(--b-wash);
+  --panel: var(--b-paper);
+  --mint: var(--b-active);
+  --muted: var(--b-muted);
+  --stroke: var(--b-line);
+  background: var(--b-paper);
+  border: 1px solid var(--b-line);
+  border-radius: 18px;
+  box-shadow: 0 14px 48px #10284822;
+}
+:is(.tool-list, .plans6) button {
+  width: 100%;
+  justify-content: start;
+  text-align: left;
+  gap: 14px;
+  padding: 12px;
+  border: 1px solid transparent;
+}
+:is(.tool-list, .plans6) button[aria-current='true'],
+.plans6 button[aria-pressed='true'] {
+  background: var(--b-mist);
+  color: var(--b-active);
+  border-color: var(--b-active);
+}
+.tool-list button > svg:last-child,
+.plans6 b {
+  margin-left: auto;
+  font-size: 14px;
+  white-space: nowrap;
+  color: var(--b-muted);
+}
+.plans6 p {
+  margin-bottom: 12px;
+}
+.plans6 button:disabled {
+  opacity: 0.68;
+}
+.unsaved {
+  background: #ffe1b7;
+  color: #66380d;
+  text-align: center;
+  padding: 10px;
+}
+@media (max-width: 1120px) {
+  main.bench {
+    width: 94%;
+  }
+}
+@media (max-height: 840px) and (min-width: 901px) {
+  main.bench {
+    padding-top: 16px;
+    padding-bottom: 8px;
+  }
+  .bench-heading {
+    margin-bottom: 13px;
+  }
+  .bench h1 {
+    font-size: 30px;
+    margin-top: 4px;
+  }
+  .inspector {
+    padding: 18px 24px;
+  }
+  .inspector h2 {
+    font-size: 23px;
+    margin: 6px 0;
+  }
+  .inspector p {
+    font-size: 14px;
+  }
+  .part-tabs {
+    margin: 12px 0;
+  }
+  .part-rows {
+    gap: 7px;
+    margin-bottom: 12px;
+  }
+  .part-rows button {
+    padding: 7px 10px;
+  }
+  .b-metrics {
+    padding: 9px 0;
+  }
+  .b-action {
+    margin-top: 12px;
+    height: 44px;
+  }
+  .bench-footer {
+    margin-top: 6px;
+  }
+  .model-view {
+    min-height: 450px;
+  }
+}
+@media (max-width: 900px) {
+  .workarea {
+    grid-template-columns: 1fr;
+    border-radius: 18px;
+  }
+  .model-view {
+    height: clamp(310px, 48dvh, 480px);
+    min-height: 0;
+  }
+  main.bench {
+    padding: 18px 0;
+  }
+  .bench-heading {
+    margin-bottom: 15px;
+  }
+  .inspector {
+    padding: 22px;
+  }
+  .bench-footer {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+@media (max-width: 630px) {
+  .bench-heading {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .bench-links {
+    justify-content: space-between;
+    width: 100%;
+    gap: 7px;
+  }
+  .map-picker,
+  .b-run {
+    font-size: 14px;
+    padding: 0 11px;
+    height: 39px;
+  }
+  .map-picker strong {
+    max-width: 36vw;
+  }
+  .model-view {
+    height: clamp(300px, 85vw, 380px);
+  }
+  .model-top {
+    top: 3%;
+    font-size: 13px;
+  }
+  .model-top button {
+    height: 34px;
+    width: 34px;
+  }
+  .model-bottom {
+    bottom: 3%;
+    gap: 6px;
+  }
+  .model-bottom button {
+    padding: 8px;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .model-bottom > button {
+    height: 41px;
+  }
+  .inspector {
+    padding: 18px;
+  }
+  .inspector h2 {
+    font-size: 23px;
+  }
+  .part-tabs {
+    margin: 14px 0 12px;
+  }
+  .bench-footer {
+    font-size: 13px;
+  }
+  .robolab > dialog:has(.tool-list, .plans6, .settings) article {
+    padding: 18px 14px;
+  }
+  .settings > div {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .settings span button {
+    padding: 9px;
+  }
+}
+/* Keep the camera feed and the map bright, even with dark controls. */
+.robolab :is(.builder, .field-book) {
+  --aqua: var(--b-active);
+  --ink: var(--b-ink);
+  --paper: var(--b-wash);
+  --shade: var(--b-muted);
+  color: var(--b-ink);
+  background: var(--b-paper);
+  border-color: var(--b-line);
+}
+.robolab :is(.builder, .field-book) .launch {
+  background: var(--b-active);
+  color: var(--b-paper);
+  box-shadow: 0 3px 8px #143e6824;
+  border-radius: 12px;
+}
+.robolab
+  :is(.builder, .field-book)
+  :is(.build-tabs, .pilot > div, .model-strip, .directions button, .choices button) {
+  background: var(--b-wash);
+  border-color: var(--b-line);
+  box-shadow: none;
+}
+.robolab :is(.builder, .field-book) :is(.lesson-list button, .auto-row, .ledger button) {
+  border-color: var(--b-line);
+}
+.robolab
+  :is(.builder, .field-book)
+  :is(
+    .build-tabs button,
+    .pilot button,
+    .choices small,
+    .coach p,
+    .model-strip small,
+    .model-strip button,
+    .lesson-list small,
+    .order-line,
+    .next-lesson > div button,
+    .pilot span svg,
+    .output svg
+  ) {
+  color: var(--b-muted);
+}
+.robolab
+  :is(.builder, .field-book)
+  :is(button[aria-pressed='true'], .build-title button, .bot-badge, .auto-row button, .paper-btn) {
+  background: var(--b-mist);
+  color: var(--b-active);
+}
+.robolab .builder :is(.build-tabs, .pilot) button[aria-pressed='true'],
+.robolab .field-book :is(.study-tabs, .path-select, .paint-tools) button[aria-pressed='true'] {
+  background: var(--b-paper);
+}
+.robolab .builder :is(.choices, .lesson-list) button[aria-pressed='true'] {
+  border-color: var(--b-active);
+  box-shadow: inset 0 0 0 1px var(--b-active);
+}
+.robolab .builder input[type='range'] {
+  accent-color: var(--b-active);
+  color-scheme: var(--b-scheme);
+}

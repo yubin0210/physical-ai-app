@@ -1,0 +1,28 @@
+[
+  { "id": "free", "name": "Free", "krw": 0, "benefit": "기본 교육, 기초 미션, 로봇 조립" },
+  { "id": "explorer", "name": "Explorer", "krw": 4900, "benefit": "추가 월드, 고급 로봇 부품" },
+  {
+    "id": "creator",
+    "name": "Creator",
+    "krw": 9900,
+    "benefit": "자유 제작, 맵 편집, 고급 AI 학습"
+  },
+  {
+    "id": "research",
+    "name": "Research",
+    "krw": 29900,
+    "benefit": "Python 연동, 연구 실험, 모델 비교"
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "krw": null,
+    "benefit": "학교와 학원의 수업 및 학생 관리"
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise",
+    "krw": null,
+    "benefit": "기업용 시뮬레이션, 맞춤 교육"
+  }
+]
